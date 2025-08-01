@@ -1,0 +1,19 @@
+# Python相关
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# 项目目录
+multimodal_fusion/
+
+# 输出文件
+results/
+logs/
+*.json（如果打包文件过大，可排除）
+
+# 编辑器配置
+.idea/
+.vscode/
+*.swp
